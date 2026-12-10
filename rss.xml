@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<rss version="2.0">
+<channel>
+  <!-- Dados gerais do feed -->
+  <title><![CDATA[ Avisos / SASocial / Estado ]]></title>
+  <lastBuildDate>Thu, 10 Dec 2026 13:18:00 +0000</lastBuildDate>
+  <link>https://github.com/SASocial/avisos-rss</link>
+  <language>pt-pt</language>
+  <description><![CDATA[ Avisos / SASocial / Estado ]]></description>
+  <category>Avisos, Rss</category>
+  <ttl>5</ttl> <!-- Tempo de atualização (minutos) -->
+
+  <!-- Aviso atual (edite o texto abaixo ou mude o número 1 para 2 ao atualizar) -->
+  <item>
+    <newsid>1</newsid> <!-- Número único do aviso -->
+    <title>Plataforma em teste</title> <!-- Título principal -->
+    <link>https://github.com/SASocial/avisos-rss</link>
+    <description><![CDATA[ A plataforma encontra-se atualmente em fase de testes. ]]></description> <!-- Texto detalhado -->
+    <guid>https://github.com/SASocial/avisos-rss/aviso-1</guid> <!-- Identificador único (não repetir) -->
+    <category>Aviso</category>
+    <pubDate>Thu, 10 Dec 2026 13:18:00 +0000</pubDate> <!-- Data em inglês -->
+  </item>
+
+</channel>
+</rss>
