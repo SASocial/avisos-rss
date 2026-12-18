@@ -3,14 +3,45 @@
 <channel>
   <!-- Dados gerais do feed -->
   <title><![CDATA[ Avisos / SASocial / Estado ]]></title>
-  <lastBuildDate>Thu, 10 Dec 2026 13:18:00 +0000</lastBuildDate>
+  <lastBuildDate>Fri, 18 Dec 2026 13:54:00 +0000</lastBuildDate>
   <link>https://github.com/SASocial/avisos-rss</link>
   <language>pt-pt</language>
   <description><![CDATA[ Avisos / SASocial / Estado ]]></description>
   <category>Avisos, Rss</category>
   <ttl>5</ttl> <!-- Tempo de atualização (minutos) -->
 
-  <!-- Aviso atual (edite o texto abaixo ou mude o número 1 para 2 ao atualizar) -->
+  <!-- Novos avisos -->
+  <item>
+    <newsid>4</newsid>
+    <title>Dia da Escola</title>
+    <link>https://github.com/SASocial/avisos-rss</link>
+    <description><![CDATA[ Celebração do Dia da Escola. Consulte o programa e as atividades previstas. ]]></description>
+    <guid>https://github.com/SASocial/avisos-rss/aviso-4</guid>
+    <category>Evento</category>
+    <pubDate>Fri, 18 Dec 2026 13:54:00 +0000</pubDate>
+  </item>
+
+  <item>
+    <newsid>3</newsid>
+    <title>Orquestra de Repertório Sinfónico - 2.ª fase</title>
+    <link>https://github.com/SASocial/avisos-rss</link>
+    <description><![CDATA[ Decorre a 2.ª fase da Orquestra de Repertório Sinfónico. Mais informações disponíveis nos canais oficiais. ]]></description>
+    <guid>https://github.com/SASocial/avisos-rss/aviso-3</guid>
+    <category>Cultura</category>
+    <pubDate>Fri, 18 Dec 2026 13:54:00 +0000</pubDate>
+  </item>
+
+  <item>
+    <newsid>2</newsid>
+    <title>João Delgado toma posse como novo presidente da Associação de Estudantes da ESCS</title>
+    <link>https://github.com/SASocial/avisos-rss</link>
+    <description><![CDATA[ João Delgado assume funções como novo presidente da Associação de Estudantes da ESCS. ]]></description>
+    <guid>https://github.com/SASocial/avisos-rss/aviso-2</guid>
+    <category>Notícia</category>
+    <pubDate>Fri, 18 Dec 2026 13:54:00 +0000</pubDate>
+  </item>
+
+  <!-- Aviso anterior -->
   <item>
     <newsid>1</newsid> <!-- Número único do aviso -->
     <title>Plataforma em teste</title> <!-- Título principal -->
