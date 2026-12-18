@@ -3,7 +3,7 @@
 <channel>
   <!-- Dados gerais do feed -->
   <title><![CDATA[ Avisos / SASocial / Estado ]]></title>
-  <lastBuildDate>Fri, 18 Dec 2026 13:54:00 +0000</lastBuildDate>
+  <lastBuildDate>Fri, 18 Dec 2026 14:03:00 +0000</lastBuildDate>
   <link>https://github.com/SASocial/avisos-rss</link>
   <language>pt-pt</language>
   <description><![CDATA[ Avisos / SASocial / Estado ]]></description>
@@ -11,6 +11,26 @@
   <ttl>5</ttl> <!-- Tempo de atualização (minutos) -->
 
   <!-- Novos avisos -->
+  <item>
+    <newsid>6</newsid>
+    <title>Inauguração da “CAVE” no Iscal</title>
+    <link>https://github.com/SASocial/avisos-rss</link>
+    <description><![CDATA[ Inauguração da “CAVE” no Iscal. Mais informações disponíveis nos canais oficiais. ]]></description>
+    <guid>https://github.com/SASocial/avisos-rss/aviso-6</guid>
+    <category>Evento</category>
+    <pubDate>Fri, 18 Dec 2026 14:03:00 +0000</pubDate>
+  </item>
+
+  <item>
+    <newsid>5</newsid>
+    <title>ENGENHAR PORTUGAL DO TERRITÓRIO A NUVEM. A NOVA ERA DE ENGENHARIA</title>
+    <link>https://github.com/SASocial/avisos-rss</link>
+    <description><![CDATA[ ENGENHAR PORTUGAL DO TERRITÓRIO A NUVEM. A NOVA ERA DE ENGENHARIA. Consulte mais detalhes nos canais oficiais. ]]></description>
+    <guid>https://github.com/SASocial/avisos-rss/aviso-5</guid>
+    <category>Evento</category>
+    <pubDate>Fri, 18 Dec 2026 14:03:00 +0000</pubDate>
+  </item>
+
   <item>
     <newsid>4</newsid>
     <title>Dia da Escola</title>
